@@ -1,10 +1,10 @@
-[![KONGQR. Show up. Grunt optional. Scan the QR code or tap here to open the app.](images/kongqr.png)](https://app.readem.workers.dev/)
+[![KONGQR. Show up. Grunt optional. Scan the QR code or tap here to open the app.](images/kongqr.png)](https://kongqr-app.pages.dev/)
 
 # KONGQR
 
 Pronounced **conquer**. The other vowels are on a rest day.
 
-**[Open KONGQR](https://app.readem.workers.dev/)** · [iPhone guide](#iphone) · [Android guide](#android)
+**[Open KONGQR](https://kongqr-app.pages.dev/)** · [iPhone guide](#iphone) · [Android guide](#android)
 
 KONGQR plans your workouts, tracks your sets and lets you compare lifts with friends. Handy when somebody claims they did twelve reps and you distinctly remember seven.
 
@@ -19,13 +19,15 @@ Once your plan is on your phone, you can log sets offline. Reconnect to sync and
 
 ## Put the silverback on your Home Screen
 
-KONGQR is a web app. Install it from your browser. If you opened this link inside a chat or social app, copy [the app link](https://app.readem.workers.dev/) into Safari or Chrome first. **Make sure the address says `app.readem.workers.dev` before you install.**
+KONGQR is a web app. Install it from your browser. If you opened this link inside a chat or social app, copy [the app link](https://kongqr-app.pages.dev/) into Safari or Chrome first. **Make sure the address says `kongqr-app.pages.dev` before you install.**
 
 The pictures show the controls to look for. Their position and wording can vary by browser version.
 
+**Already training on the previous site?** Open your old app online and let it sync first. Sign in here with the same account and check your workout history before removing the old icon. Offline changes stay with the original app until they sync.
+
 ### iPhone
 
-[Open KONGQR in Safari](https://app.readem.workers.dev/) · [Full-size iPhone picture](images/iphone.png)
+[Open KONGQR in Safari](https://kongqr-app.pages.dev/) · [Full-size iPhone picture](images/iphone.png)
 
 1. Tap the page menu or **•••** by the address. If you already see the share icon, tap it directly.
 2. Choose **Share** and scroll down to **Add to Home Screen**.
@@ -37,7 +39,7 @@ Can't find the option? Scroll to **Edit Actions** in the share sheet and add it 
 
 ### Android
 
-[Open KONGQR in Chrome](https://app.readem.workers.dev/) · [Full-size Android picture](images/android.png)
+[Open KONGQR in Chrome](https://kongqr-app.pages.dev/) · [Full-size Android picture](images/android.png)
 
 1. Tap **⋮** beside the address.
 2. Choose **Install and create shortcut**. Depending on your version, look for **Add to Home screen** or **Install app**.
@@ -49,6 +51,6 @@ Only seeing **Create shortcut**? That opens a browser tab. Check that you're on 
 
 ---
 
-**[Open KONGQR](https://app.readem.workers.dev/)** · [Privacy](https://app.readem.workers.dev/#/privacy)
+**[Open KONGQR](https://kongqr-app.pages.dev/)** · [Privacy](https://kongqr-app.pages.dev/#/privacy)
 
 Your phone is ready. The squat rack is still taken.
