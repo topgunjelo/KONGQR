@@ -17,6 +17,18 @@ KONGQR plans your workouts, tracks your sets and lets you compare lifts with fri
 
 Once your plan is on your phone, you can log sets offline. Reconnect to sync and see what your friends have been up to.
 
+## Opening a clan link from Messenger
+
+Tap the link. If you're signed in, the clan opens directly. Otherwise, **Sign in here** takes you back to that clan. Opening a link won't join a clan for you.
+
+If Safari opens and you're already signed in on your Home Screen, skip the second sign-in.
+
+1. Tap **Copy link for app** or copy the original link in Messenger.
+2. Open KONGQR using the silverback icon.
+3. Tap **Territory → Open link → Paste and open**. If prompted, allow the paste or paste the link into the field yourself.
+
+The same steps work for profile links. Inside KONGQR chat, just tap **Open clan** or the person's username.
+
 ## Put the silverback on your Home Screen
 
 KONGQR is a web app. Install it from your browser. If you opened this link inside a chat or social app, copy [the app link](https://kongqr-app.pages.dev/) into Safari or Chrome first. **Make sure the address says `kongqr-app.pages.dev` before you install.**
